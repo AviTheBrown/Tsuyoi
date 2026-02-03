@@ -3,15 +3,6 @@
 version = 4
 
 [[package]]
-name = "Tsuyoi"
-version = "0.1.0"
-dependencies = [
- "exn",
- "thiserror",
- "tokio",
-]
-
-[[package]]
 name = "bitflags"
 version = "2.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -216,6 +207,15 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn",
+]
+
+[[package]]
+name = "tsuyoi"
+version = "0.1.0"
+dependencies = [
+ "exn",
+ "thiserror",
+ "tokio",
 ]
 
 [[package]]
